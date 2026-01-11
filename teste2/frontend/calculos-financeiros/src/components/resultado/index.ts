@@ -1,0 +1,1 @@
+export { ResultadoCard } from "./resultadoCard";
